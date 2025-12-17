@@ -1,0 +1,186 @@
+ 
+
+
+body {
+    background-color: #ffecd2;
+    color: black;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+  
+
+  #container {
+    display: none;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    text-align: center;
+    width: 90%;
+    max-width: 650px;
+    gap: 50px;
+  }
+  
+
+  .imageStyle {
+    width: 100%;
+    height: auto;
+    margin-bottom: 35px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  }
+  
+
+  #containerChoices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .choiceButton {
+    background-color: #ffffff;
+    border: 1px solid #ff7e5f;
+    padding: 15px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .choiceButton:hover {
+    background-color: #ff7e5f;
+    color: #fff;
+  }
+  
+  .buttonSelected {
+    background-color: #ff7e5f;
+    color: #fff;
+    border-color: #feb47b;
+  }
+  
+
+
+
+
+  .correctOption {
+    background-color: #66bb6a !important;
+    color: white;
+    border-color: #66bb6a;
+  }
+  
+
+
+  .wrongOption {
+    background-color: #ef5350 !important;
+    color: white;
+    border-color: #ef5350;
+  }
+  
+
+
+
+
+.timeWarning {
+    transform: scale(1.05);
+    background-color: #ef5350 !important;
+    transition: all 0.3s ease;
+}
+
+
+
+  #timer {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 9px 0;
+    background-color: #fff;
+    padding: 8px 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+ 
+
+
+
+
+  #btnNext, #btnStart {
+    background-color: #ff7e5f;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.15);
+    margin-top: 20px;
+    gap: 15px;
+  }
+
+
+  #replaybtn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  #replayGame {
+    display: none;
+    justify-content: center;
+    background-color: #ff7e5f;
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    gap: 15px;
+    box-shadow: none;
+    outline: none; 
+    border: none;
+
+  }
+  
+  #btnNext:hover, #replayGame:hover, #btnStart:hover {
+    transform: scale(1.05);
+  }
+  
+
+
+
+  .scoreDisplay {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: black;
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    margin-top: 20px;
+  }
+  
+
+
+
+
+
+
+  
+
+  @media (max-width: 500px) {
+    #container {
+      padding: 20px;
+    }
+  
+    .choiceButton {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  
+    #btnNext, #replayGame, #btnStart {
+      font-size: 1rem;
+      padding: 10px 25px;
+    }
+  }
+  
